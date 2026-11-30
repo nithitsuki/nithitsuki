@@ -31,12 +31,12 @@ I have a [personal website](https://nithitsuki.com). If you're from amrita, chec
 
 <div align="center">
 
-For serious folks: I'm a serious [homelabber](https://nithitsuki.com/homelab/), here's my [portfolio site](https://dev.nithitsuki.com/), and I'm all for anti-slop work <br>
-Dual degree in electronic systems and CS — Indian Institute Of Technology Madras (IITM) and AVV. 
+For serious folks: I'm a hardcore [homelabber](https://nithitsuki.com/homelab/), here's my [portfolio site](https://dev.nithitsuki.com/), checkout pinned repos & [blogs](http://dev.nithitsuki.com/blogs) <br>
+Dual degree in electronic systems and CS - Indian Institute Of Technology Madras (IITM) and AVV. 
 </div>
 
 <div align="center">
     
-contact info & guidelines [here](nithitsuki.com/contact) · areas of interest: Systems, Electronics, Emacs, Self-hosting, indie web, and more 
+contact info & guidelines [here](https://nithitsuki.com/contact) · areas of interest: Systems, Electronics, Emacs, Self-hosting, indie web, and more 
 
 </div>
