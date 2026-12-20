@@ -13,6 +13,14 @@
 </div>
 
 <div align="center">
+"the more people that believe even an unwinnable fight is worth fighting for
+the less unwinnable it becomes" - me
+</div>
+
+<br>
+
+
+<div align="center">
   <table border="0" cellpadding="0" cellspacing="0">
     <tr>
       <td><picture><img src="https://static.wikia.nocookie.net/aesthetics/images/2/27/9fb6eba33db80cea8c8d0ac9697e8670.jpg" width="128" height="128"></picture></td>
